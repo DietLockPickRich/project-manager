@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="projectmanager/projectmanager.csproj" />
+  <Project Path="TestingProjectManager/TestingProjectManager.csproj" />
+</Solution>

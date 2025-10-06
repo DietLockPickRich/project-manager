@@ -1,0 +1,41 @@
+﻿<div class="project-header mb-4 p-3 bg-light rounded">
+    <h2 id="projectName"></h2>
+    <div class="row">
+        <div class="col-md-6">
+            <strong>Client:</strong> <span id="clientName"></span><br>
+            <strong>Project Number:</strong> <span id="projectNumber"></span>
+        </div>
+        <div class="col-md-6">
+            <strong>Status:</strong> <span id="projectStatus"></span><br>
+            <strong>Budget:</strong> <span id="projectBudget"></span>
+        </div>
+    </div>
+    <hr>
+    <h4>Summary</h4>
+    <div class="row">
+        <div class="col-md-6"><strong>Total Hours Billed:</strong> <span id="summaryTotalHours"></span></div>
+        <div class="col-md-6"><strong>Total Billed Amount:</strong> <span id="summaryTotalAmount"></span></div>
+    </div>
+</div>
+
+
+<h3>Work Log Entries</h3>
+<table class="table">
+    <thead>
+    <tr>
+        <th>Date of Work</th>
+        <th>Description</th>
+        <th>Hours</th>
+        <th>Rate</th>
+        <th>Total</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody id="worklogListTbody">
+    </tbody>
+</table>
+
+@section Scripts
+{
+    <script type="module" src="/js/projectDetails.js"></script>
+}

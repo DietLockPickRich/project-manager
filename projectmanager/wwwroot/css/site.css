@@ -1,0 +1,122 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.btnn{
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 12px;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+
+  color: #000000;
+
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btnn::before {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 30px;
+  
+  background-color: currentColor;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.btnn:hover {
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.btnn:active {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: translateY(1px);
+}
+
+.btn-delete {
+  background-color: #ffa2a2;
+  border: 1px solid #f37474;
+}
+
+.btn-delete::before {
+  -webkit-mask-image: url('./../btn-delete.svg');
+  mask-image: url('./../btn-delete.svg');
+}
+
+.btn-delete:hover {
+  background-color: #ffa2a2;
+  border-color: #f37474;
+}
+
+.btn-delete:active {
+  background-color: #f37474;
+}
+
+.btn-delete:focus {
+  outline: 2px solid #ffa2a2;
+  outline-offset: 2px;
+}
+
+.btn-edit {
+  background-color: #a6deff;
+  border: 1px solid #79caef;
+}
+
+.btn-edit::before {
+  -webkit-mask-image: url('./../btn-edit.svg');
+  mask-image: url('./../btn-edit.svg');
+}
+
+.btn-edit:hover {
+  background-color: #a6deff;
+  border-color: #79caef;
+}
+
+.btn-edit:active {
+  background-color: #79caef;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: translateY(1px);
+}
+
+.btn-edit:focus {
+  outline: 2px solid #79caef;
+  outline-offset: 2px;
+}

@@ -1,0 +1,84 @@
+﻿@{
+    ViewData["Title"] = "Project Management";
+}
+
+<h3>Existing Clients</h3>
+<table class="table">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Project Name</th>
+        <th>Project Number</th>
+        <th>Client Name</th>
+        <th>Status</th>
+        <th>Hours Total</th>
+        <th>Budget</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody id="projectListTbody">
+    </tbody>
+</table>
+
+@*todo: change Modal from client to project*@
+<div class="modal fade modal-lg" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                @*<form>*@
+                    <div class="modal-body">
+                        <form id="editProjectForm">
+                            <div class="row mb-3">
+                                <label for="inputProjectName" class="col-sm-3 col-form-label">Project Name</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputProjectName">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputProjectNumber" class="col-sm-3 col-form-label">Project Number</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputProjectNumber">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputClientName" class="col-sm-3 col-form-label">Client Name</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputClientName">
+                                </div>
+                            </div>
+                            
+                            <div class="row mb-3">
+                                <label for="inputStatus" class="col-sm-3 col-form-label">Status</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputStatus">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputBudget" class="col-sm-3 col-form-label">Budget</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputBudget">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                @*</form>*@
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" id="saveButton">Save changes</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts
+{
+    <script type="module" src="/js/projects.js"></script>
+}

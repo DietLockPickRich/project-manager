@@ -1,0 +1,79 @@
+﻿@{
+    ViewData["Title"] = "Client Management";
+}
+
+<h3>Existing Clients</h3>
+<table class="table">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Contact Person</th>
+        <th>Client number</th>
+        <th>Date added</th>
+        <th>Projects</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody id="clientListTbody">
+    </tbody>
+</table>
+
+
+
+
+<!-- Modal -->
+<div class="modal fade modal-lg" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                @*<form>*@
+                    <div class="modal-body">
+                        <form id="editClientForm">
+                            <div class="row mb-3">
+                                <label for="inputClientName" class="col-sm-3 col-form-label">Client Name</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputClientName">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputContactPerson" class="col-sm-3 col-form-label">Contact Person</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputContactPerson">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputClientNumber" class="col-sm-3 col-form-label">Client Number</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputClientNumber">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputDateAdded" class="col-sm-3 col-form-label">Date Added</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputDateAdded">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                @*</form>*@
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" id="saveButton">Save changes</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts
+{
+    <script type="module" src="/js/clients.js"></script>
+}
